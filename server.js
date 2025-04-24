@@ -23,7 +23,7 @@ dbConnect();
 
 app.use(express.json());
 
-// Router List
+// Router Lists
 app.use("/employees", Employees);
 app.use("/departments", Departments);
 app.use("/designations", Designations);
